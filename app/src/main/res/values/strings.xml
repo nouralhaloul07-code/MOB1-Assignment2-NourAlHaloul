@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AndroidVersions</string>
+    <string name="sort">Sort</string>
+    <string name="android_version_logo">Android version logo</string>
+</resources>
